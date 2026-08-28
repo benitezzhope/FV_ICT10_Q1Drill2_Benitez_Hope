@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working with Numbers</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+<script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+<style>
+    .button{
+        background-color: rgb(156, 198, 197);
+        border: none;
+        border-radius: 15px;
+        color: rgb(249, 251, 251);
+        text-align: center;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        height: 50px;
+        width: 100px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    }
+    
+    .styled_something{
+        background-color: rgb(255, 255, 255);
+        border: none;
+        border-radius: 10px;
+        color: rgb(156, 198, 197);
+        padding: 10px 10px;
+        text-align: center;
+        font-size: 15px;
+        margin: 4px 2px;
+        cursor: text;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        width: 400px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    }
+    .styled_login{
+        background-color: rgb(255, 255, 255);
+        border: none;
+        border-radius: 10px;
+        color: rgb(156, 198, 197);
+        padding: 10px 10px;
+        text-align: center;
+        font-size: 15px;
+        margin: 4px 2px;
+        cursor: text;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        width: 290px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    }
+
+</style>
+</head>
+<body>
+    <center>
+<div style="background-color: rgb(201, 244, 232); padding-top: 20px; margin-top: 120px; width: 500px; height: 500px; align-items: center; border-radius: 40px; box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;">
+
+    <form>
+        <h1 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: rgb(252, 255, 255); text-shadow: #3c877a 1px 0 10px;">⋆ Hope's Calculator ⋆</h1>
+
+        <input type="text" id="user_input" class="styled_login" placeholder="Input username...">
+
+        <input type="button" py-click="greetings" value="Sign-in"  class="button" style="height: 40px;">
+    </form>
+    <br><br>
+ 
+    <form>
+            <input type="number" id="num1" class="styled_something" placeholder="Input first value...">
+            <input type="number" id="num2" class="styled_something" placeholder="Input second value..."><br>
+
+            <br><br>
+            
+            <input type="button" py-click="adding_numbers" value="Add" class="button">
+
+            <input type="button" py-click="subtracting_numbers" value="Subtract" class="button">
+
+            <input type="button" py-click="multiplying_numbers" value="Multiply" class="button">
+
+            <input type="button" py-click="dividing_numbers" value="Divide"  class="button">
+
+            </form>
+
+            <br><br>
+
+        <div id="result" style="color: rgb(156, 198, 197); font-size: 20px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; background-color: white; border-radius: 20px; width: 420px; height: 50px; padding-top: 25px; box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;">
+        </div>
+        <py-script src="main.py"></py-script>
+</center>
+</div>
+
+</body>
+</html>
